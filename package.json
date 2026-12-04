@@ -1,0 +1,14 @@
+
+{
+  "name": "mafia-online-server",
+  "version": "1.0.0",
+  "description": "Online multiplayer server for Mafia game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
